@@ -1,0 +1,50 @@
+{
+  "name": "crafyor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
+    "db:backup": "tsx src/db/backup.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.15",
+    "bcryptjs": "^3.0.2",
+    "drizzle-orm": "^0.44.0",
+    "framer-motion": "^12.6.0",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "nodemailer": "^7.0.3",
+    "otpauth": "^9.4.0",
+    "pdfkit": "^0.17.1",
+    "pg": "^8.16.0",
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^6.4.17",
+    "@types/pdfkit": "^0.13.9",
+    "@types/pg": "^8.15.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "drizzle-kit": "^0.31.1",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "^15.3.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.3"
+  }
+}

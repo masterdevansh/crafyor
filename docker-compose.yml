@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: crafyor-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: crafyor
+      POSTGRES_PASSWORD: crafyor_dev_password
+      POSTGRES_DB: crafyor
+    ports:
+      - "5432:5432"
+    volumes:
+      - crafyor_pgdata:/var/lib/postgresql/data
+
+volumes:
+  crafyor_pgdata:
